@@ -71,6 +71,7 @@ Prima di proporre l'outline:
 | Tematico (azienda consolidata, conta lo stato attuale più della storia) | `company-teardown/teamsystem-michelon.md` | leve o flywheel inclusi: `company-teardown/weroad-mastella.md` |
 | Playbook (educational breakdown) | `company-teardown/weroad-mastella.md`, più l'estratto Atlassian/Hermann in `references/examples/atlassian-hermann.md` (il testo integrale non è nel sistema) | sezione "Facciamo i conti" inclusa: `company-teardown/satispay-michelon.md` |
 | Qualsiasi formato | (si aggiunge agli articoli della riga del formato) | analisi dei numeri inclusa in Fase 2: `company-teardown/startup-italiane-2026-albanese.md`, il modello per gli indicatori calcolati sui dati pubblici (ricavo per cliente nel tempo, clienti e ricavi per persona, valutazione implicita, ritmo mensile proiettato, moltiplicatore chiesto dal target) |
+| Qualsiasi formato | (si aggiunge agli articoli della riga del formato) | bilanci depositati letti (Registro Imprese, XBRL): `company-teardown/veralab-allievi.md`, il modello per leggere il bilancio come traccia di una scelta (fonti e impieghi, scadenze, EBITDA reported contro adjusted, cuscinetto patrimoniale, distruzione contro trasformazione di valore) |
 
 Se in Fase 3 l'utente cambia formato, leggi gli articoli del nuovo formato prima di rifare l'outline.
 
