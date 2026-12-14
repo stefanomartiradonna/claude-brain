@@ -45,6 +45,10 @@ skills/synced/
 chrome/
 state/
 
+# Schede su executive reali create dalla skill exec-context (context-nome-cognome.md):
+# dati su persone, mai in un repo pubblico
+context-*.md
+
 # OS e editor
 .DS_Store
 Thumbs.db

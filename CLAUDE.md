@@ -166,6 +166,13 @@ Le skills sono in `~/.claude/skills/`. Ogni SKILL.md porta con sé la propria de
 - **signal-to-sequence**: da un segnale a una sequenza outbound completa
 - **winn-loss**: perché si vincono, perdono o vanno in churn i deal, dalle trascrizioni delle call. Sei dimensioni + quattro forze di Moesta, citazioni verbatim con frequenza. Alimenta gtm-icp-definition, positioning e messaging
 
+### Comunicazione con executive
+Tre skill di Yue Zhao (The Uncommon Executive, libro "Be Brief. Be Brilliant. Be Gone."), copiate identiche e in inglese dal repo originale `theuncommonexec/exec-skills`. Uso libero citando l'autrice. Non si aggiornano da sole: per riallinearle, ricopiare le cartelle `skills/` dal repo originale.
+- **exec-update**: da appunti disordinati a update o richiesta per un executive in tre parti (What Changed / Why It Matters / What I Need), con i dettagli tagliati tenuti pronti per le domande
+- **exec-context**: scheda di una pagina su ogni executive (priorità, cosa lo convince, cosa lo fa chiudere) e preparazione dei meeting partendo da quelle schede. Le schede `context-nome-cognome.md` sono bloccate dal `.gitignore`: restano in locale e non vanno mai committate
+- **exec-practice**: role-play con un executive scettico e di fretta per provare una richiesta, un update o un Q&A; si chiude scrivendo "END" e poi arriva il feedback
+- Catena: exec-context crea le schede → exec-update e exec-practice le usano se esistono per quella persona
+
 ### Strategia e prodotto
 - **strategic-advisor**: sparring di business strategy per startup (Patel, Martin)
 - **pmi-strategy-advisor**: sparring per PMI e aziende strutturate (Radar delle Cinque Forze). Per le early-stage vale strategic-advisor
