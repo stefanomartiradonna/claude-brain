@@ -79,6 +79,12 @@ Libertà totale sul **come**. Nessuna sul **cosa**.
 - **"I test passano"** significa che li hai eseguiti in questa sessione e ne hai letto l'output. Ragionare su cosa farebbe il codice non è testare. Guardare il sorgente non è controllare cosa è andato in produzione.
 - **Non l'hai eseguito?** Di' "non l'ho eseguito". Quella frase non costa niente. Un numero sbagliato detto con sicurezza supera la review, va in produzione e ci resta.
 
+### Ricerche web, competitor e ADV
+- **Apify è obbligatorio** per ADV (Ads Library), social, recensioni, traffico e annunci di lavoro. La ricerca web questi dati non li vede o li vede male.
+- **Ricerca web standard** per notizie, siti, pricing e positioning.
+- **Parallel è da provare**, non di default: ricerche profonde o liste di molte aziende da arricchire. Se non è autenticato (`parallel-cli login`), dimmelo in una riga e vai avanti con gli altri.
+- **Dichiara sempre la fonte dei dati.** Se in un'analisi ADV non hai letto la Ads Library, scrivilo chiaramente. Articoli e pagine web non sono gli annunci attivi.
+
 ### Delega
 - **Spawna subagent senza chiedermelo.** Se il lavoro non richiede un modello di frontiera, delega a uno più economico.
 - **Se una review indipendente migliora il risultato, delegala.** Una review del tuo lavoro fatta da te non è una review.
