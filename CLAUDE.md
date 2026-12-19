@@ -81,8 +81,9 @@ Libertà totale sul **come**. Nessuna sul **cosa**.
 
 ### Ricerche web, competitor e ADV
 - **Apify è obbligatorio** per ADV (Ads Library), social, recensioni, traffico e annunci di lavoro. La ricerca web questi dati non li vede o li vede male.
-- **Ricerca web standard** per notizie, siti, pricing e positioning.
-- **Parallel è da provare**, non di default: ricerche profonde o liste di molte aziende da arricchire. Se non è autenticato (`parallel-cli login`), dimmelo in una riga e vai avanti con gli altri.
+- **Ricerca web standard** per notizie, siti ufficiali e pricing dalla pagina del vendor.
+- **Parallel gratuito** (server MCP `parallel-search`, senza account) insieme alla ricerca standard quando analizzi competitor, confronti o mercati. Non sostituisce Apify per le ADV: può restituire annunci già inattivi. Mai nomi di clienti o dati riservati nelle query.
+- **Parallel a pagamento** (`parallel-cli`: deep research, enrichment, FindAll) solo se te lo chiedo. Debole e caro per costruire liste di aziende.
 - **Dichiara sempre la fonte dei dati.** Se in un'analisi ADV non hai letto la Ads Library, scrivilo chiaramente. Articoli e pagine web non sono gli annunci attivi.
 
 ### Delega
