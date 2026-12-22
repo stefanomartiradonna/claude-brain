@@ -12,7 +12,7 @@
 
 È il riferimento per **leggere come un'azienda si procura i clienti e quanto le costa farlo**. Il pezzo precedente di Albanese fa le divisioni sui numeri pubblici (ricavo per cliente, clienti per persona). Questo guarda il motore: da quale porta entra il cliente, chi paga per farlo entrare e in che momento esce la cassa.
 
-Da leggere ogni volta che il teardown racconta l'acquisizione dei clienti, il passaggio da un modello di vendita a un altro, o cosa compra il round in termini di crescita. In qualsiasi formato.
+Da leggere ogni volta che il teardown racconta l'acquisizione dei clienti, il passaggio da un modello di vendita a un altro, o cosa compra il round in termini di crescita. In qualsiasi formato. Per calcolare i tre numeri (tetto di spesa per cliente, per lead, payback) si legge insieme a `funnel-b2b-dassereto.md`.
 
 ---
 
